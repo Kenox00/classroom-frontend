@@ -1,6 +1,6 @@
 import { Subject } from "@/types";
 
-export const DEPARTMENT = ['cs','math','english'];
+export const DEPARTMENT = ['Computer Science','Mathematics','English','Physics'];
 export const  DEPARTMENT_OPTIONS = DEPARTMENT.map((dept)=>({
   value:dept,
   label:dept,
