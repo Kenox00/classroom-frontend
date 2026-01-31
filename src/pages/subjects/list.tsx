@@ -1,14 +1,14 @@
-import { ListView } from '@/components/refine-ui/views/list-view.tsx';
-import { Breadcrumb } from '@/components/refine-ui/layout/breadcrumb.tsx';
+import { ListView } from '@/components/refine-ui/views/list-view';
+import { Breadcrumb } from '@/components/refine-ui/layout/breadcrumb';
 import { SearchIcon } from 'lucide-react';
 import { useMemo, useState } from 'react';
-import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/components/ui/select.tsx';
+import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/components/ui/select';
 import { DEPARTMENT_OPTIONS } from '@/constants';
-import { CreateButton } from '@/components/refine-ui/buttons/create.tsx';
+import { CreateButton } from '@/components/refine-ui/buttons/create';
 import { useTable } from '@refinedev/react-table';
 import { Subject } from '@/types';
 import { ColumnDef } from '@tanstack/react-table';
-import { Badge } from '@/components/ui/badge.tsx';
+import { Badge } from '@/components/ui/badge';
 import { DataTable } from '@/components/refine-ui/data-table/data-table';
 
 const SubjectList = () => {
@@ -77,7 +77,7 @@ const SubjectList = () => {
         <h1 className="page-title">Subjects</h1>
         <div className="intro-row">
             <p>Quick access to essential metric and management tools.</p>
-            <div className="action-row">
+            <div className="actions-row">
               <div className="flex gap-2 w-full sm:w-auto">
                 <div className="search-field">
                   <SearchIcon className="search-icon"/>
@@ -101,7 +101,7 @@ const SubjectList = () => {
                         All Department
                       </SelectItem>
                       {DEPARTMENT_OPTIONS.map(department => (
-                        <SelectItem value={department.value} >
+                        <SelectItem key={department.value} value={department.value} >
                           {department.label}
                         </SelectItem>
                       ))}
