@@ -64,11 +64,10 @@ function App() {
                   </Layout>
                 }>
                 <Route path ="/" element={<Dashboard/>}/>
-                <Route path ="/subjects">
-                  <Route index element={<SubjectList/>}/>
-                  <Route path="create" element={<SubjectCreate/>}/>
-                </Route>
-
+                  <Route path ="/subjects">
+                    <Route index element={<SubjectList/>}/>
+                    <Route path="create" element={<SubjectCreate/>}/>
+                  </Route>
                 </Route>
               </Routes>
               <Toaster />
